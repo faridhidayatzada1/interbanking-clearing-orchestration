@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: saga-state-machine
+  datasource:
+    url: jdbc:postgresql://localhost:5456/mydb
+    username: myuser
+    password: mypassword
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+bank:
+  api:
+    base-url: http://localhost:${server.port}/v1/mock/bank
+
+server:
+  port: 8081
